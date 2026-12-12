@@ -1,0 +1,5 @@
+# PSRAM clock 40 MHz (the chip fragment sets 80 MHz; this one comes after it).
+CONFIG_SPIRAM_SPEED_40M=y
+# CONFIG_SPIRAM_SPEED_80M is not set
+# CONFIG_SPIRAM_SPEED_120M is not set
+# CONFIG_SPIRAM_SPEED_200M is not set

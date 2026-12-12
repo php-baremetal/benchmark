@@ -1,0 +1,983 @@
+{
+    "file": "esp32p4-eth.log",
+    "rows": {
+        "env": {
+            "id": "env",
+            "unit": "info",
+            "label": "esp32p4-eth",
+            "mode": "full",
+            "suite": "1.0.0",
+            "php": "8.5.13",
+            "int_size": 4,
+            "memory_limit": "30408704",
+            "extensions": "Core,pcre,hash,json,random,Reflection,uri,standard,SPL,events,bench_native,gpio,sys,web,phpbm_board",
+            "chip": "ESP32-P4",
+            "cpu_mhz": 360,
+            "sdk_os": "v6.1.1",
+            "xram_size": 33554432,
+            "internal_heap_size": 542091,
+            "platform": "esp32",
+            "default_gpio": 2,
+            "os": "ESP-IDF",
+            "os_version": "v6.1.1",
+            "cpu_mhz_config": 360,
+            "xram_type": "psram",
+            "xram_mode": "hex",
+            "xram_mhz": 200,
+            "flash_mode": "dio",
+            "flash_freq": "80m",
+            "optimization": "size",
+            "l2cache_bytes": 131072,
+            "tick_hz": 1000,
+            "php_core": 1,
+            "vm_kind": "call",
+            "opcache": "off",
+            "resolution_ns": 7000,
+            "read_ns": 7927.65
+        },
+        "memory.footprint": {
+            "id": "memory.footprint",
+            "unit": "bytes",
+            "zend_usage": 587768,
+            "zend_peak": 633768,
+            "zend_reserved": 1048576,
+            "xram_size": 33554432,
+            "xram_free": 1422032,
+            "xram_largest_free": 1409024,
+            "internal_free": 424211,
+            "internal_size": 542091,
+            "xram_used": 32132400
+        },
+        "memory.compile_small": {
+            "id": "memory.compile_small",
+            "unit": "bytes",
+            "lines": 20,
+            "source_bytes": 436,
+            "kept": 2144,
+            "peak": 40432,
+            "compile_us": {
+                "n": 5,
+                "min": 3672,
+                "median": 3813,
+                "p90": 5186,
+                "p99": 5186,
+                "max": 5186,
+                "mean": 4062.4,
+                "stddev": 635.9373396805695
+            },
+            "reps": 5
+        },
+        "memory.compile_medium": {
+            "id": "memory.compile_medium",
+            "unit": "bytes",
+            "lines": 74,
+            "source_bytes": 1781,
+            "kept": 9296,
+            "peak": 51248,
+            "compile_us": {
+                "n": 5,
+                "min": 8391,
+                "median": 8634,
+                "p90": 9325,
+                "p99": 9325,
+                "max": 9325,
+                "mean": 8698,
+                "stddev": 370.8887973503648
+            },
+            "reps": 5
+        },
+        "memory.compile_large": {
+            "id": "memory.compile_large",
+            "unit": "bytes",
+            "lines": 172,
+            "source_bytes": 4729,
+            "kept": 26432,
+            "peak": 136528,
+            "compile_us": {
+                "n": 5,
+                "min": 15006,
+                "median": 15366,
+                "p90": 18287,
+                "p99": 18287,
+                "max": 18287,
+                "mean": 15854.6,
+                "stddev": 1367.906721966085
+            },
+            "reps": 5
+        },
+        "memory.working_set": {
+            "id": "memory.working_set",
+            "unit": "bytes",
+            "bytes_per_row": 356.528,
+            "probe_rows": 1000,
+            "rows_that_fit": 74083,
+            "target_rows": 5000,
+            "build_ms": 56.185,
+            "target_bytes": 1815216,
+            "scan_ms": 30.696,
+            "note": "rows of 5 fields: id, ts, sensor, value, tags (2 strings)"
+        },
+        "cpu.loop_iteration": {
+            "id": "cpu.loop_iteration",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 212.4,
+            "median": 212.45,
+            "p90": 212.8,
+            "p99": 217.4,
+            "max": 217.4,
+            "mean": 212.83,
+            "stddev": 1.27,
+            "iterations": 20000
+        },
+        "cpu.int_add": {
+            "id": "cpu.int_add",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 220.2,
+            "median": 220.4,
+            "p90": 220.45,
+            "p99": 220.45,
+            "max": 220.45,
+            "mean": 220.357,
+            "stddev": 0.103,
+            "iterations": 20000
+        },
+        "cpu.float_mul": {
+            "id": "cpu.float_mul",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 462.45,
+            "median": 466.35,
+            "p90": 466.45,
+            "p99": 466.45,
+            "max": 466.45,
+            "mean": 466.023,
+            "stddev": 1.01,
+            "iterations": 20000
+        },
+        "cpu.string_append": {
+            "id": "cpu.string_append",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 1045.55,
+            "median": 1045.75,
+            "p90": 1046.05,
+            "p99": 1048.1,
+            "max": 1048.1,
+            "mean": 1045.91,
+            "stddev": 0.619,
+            "iterations": 20000
+        },
+        "cpu.array_append": {
+            "id": "cpu.array_append",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 649.5,
+            "median": 650.25,
+            "p90": 661.5,
+            "p99": 668.2,
+            "max": 668.2,
+            "mean": 654.05,
+            "stddev": 6.269,
+            "iterations": 20000
+        },
+        "cpu.array_read": {
+            "id": "cpu.array_read",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 373.55,
+            "median": 373.75,
+            "p90": 373.85,
+            "p99": 373.9,
+            "max": 373.9,
+            "mean": 373.723,
+            "stddev": 0.103,
+            "iterations": 20000
+        },
+        "cpu.hash_write": {
+            "id": "cpu.hash_write",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 765.65,
+            "median": 773.6,
+            "p90": 776,
+            "p99": 776.1,
+            "max": 776.1,
+            "mean": 771.933,
+            "stddev": 3.929,
+            "iterations": 20000
+        },
+        "cpu.hash_read": {
+            "id": "cpu.hash_read",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 739.9,
+            "median": 748.5,
+            "p90": 758.8,
+            "p99": 762.25,
+            "max": 762.25,
+            "mean": 748.107,
+            "stddev": 6.618,
+            "iterations": 20000
+        },
+        "cpu.function_call": {
+            "id": "cpu.function_call",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 1444.9,
+            "median": 1445.25,
+            "p90": 1445.55,
+            "p99": 1446.7,
+            "max": 1446.7,
+            "mean": 1445.333,
+            "stddev": 0.423,
+            "iterations": 20000
+        },
+        "cpu.method_call": {
+            "id": "cpu.method_call",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 1547.4,
+            "median": 1547.5,
+            "p90": 1547.75,
+            "p99": 1547.85,
+            "max": 1547.85,
+            "mean": 1547.527,
+            "stddev": 0.125,
+            "iterations": 20000
+        },
+        "cpu.static_call": {
+            "id": "cpu.static_call",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 1243.6,
+            "median": 1243.7,
+            "p90": 1243.9,
+            "p99": 1243.9,
+            "max": 1243.9,
+            "mean": 1243.723,
+            "stddev": 0.088,
+            "iterations": 20000
+        },
+        "cpu.closure_call": {
+            "id": "cpu.closure_call",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 1533.4,
+            "median": 1542.8,
+            "p90": 1549.75,
+            "p99": 1551.65,
+            "max": 1551.65,
+            "mean": 1542.527,
+            "stddev": 4.688,
+            "iterations": 20000
+        },
+        "cpu.internal_call": {
+            "id": "cpu.internal_call",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 766.45,
+            "median": 769.65,
+            "p90": 771.4,
+            "p99": 771.6,
+            "max": 771.6,
+            "mean": 769.533,
+            "stddev": 1.46,
+            "iterations": 20000
+        },
+        "cpu.property_write": {
+            "id": "cpu.property_write",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 337.45,
+            "median": 337.5,
+            "p90": 337.55,
+            "p99": 337.55,
+            "max": 337.55,
+            "mean": 337.507,
+            "stddev": 0.032,
+            "iterations": 20000
+        },
+        "cpu.object_new": {
+            "id": "cpu.object_new",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 4316.45,
+            "median": 4330.5,
+            "p90": 4343.65,
+            "p99": 4347.2,
+            "max": 4347.2,
+            "mean": 4330.403,
+            "stddev": 8.947,
+            "iterations": 20000
+        },
+        "cpu.sprintf": {
+            "id": "cpu.sprintf",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 18191.6,
+            "median": 18397.1,
+            "p90": 18504.15,
+            "p99": 18517.85,
+            "max": 18517.85,
+            "mean": 18389.39,
+            "stddev": 99.11,
+            "iterations": 20000
+        },
+        "cpu.json_encode": {
+            "id": "cpu.json_encode",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 18814.15,
+            "median": 18885.95,
+            "p90": 18955.7,
+            "p99": 19002.25,
+            "max": 19002.25,
+            "mean": 18884.727,
+            "stddev": 54.627,
+            "iterations": 20000
+        },
+        "cpu.preg_match": {
+            "id": "cpu.preg_match",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 15199.65,
+            "median": 15306.55,
+            "p90": 15410.95,
+            "p99": 15493.25,
+            "max": 15493.25,
+            "mean": 15321.473,
+            "stddev": 64.1,
+            "iterations": 20000
+        },
+        "gpio.php_write": {
+            "id": "gpio.php_write",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 1574.94,
+            "median": 1588.56,
+            "p90": 1594.32,
+            "p99": 1594.62,
+            "max": 1594.62,
+            "mean": 1586.568,
+            "stddev": 6.908,
+            "pin": 2,
+            "writes": 50000,
+            "toggle_khz": 314.75
+        },
+        "gpio.c_write": {
+            "id": "gpio.c_write",
+            "unit": "ns/op",
+            "n": 15,
+            "min": 451.798,
+            "median": 454.302,
+            "p90": 461.246,
+            "p99": 462.63,
+            "max": 462.63,
+            "mean": 455.931,
+            "stddev": 3.877,
+            "writes": 500000,
+            "toggle_khz": 1100.589,
+            "php_over_c": 3.497,
+            "note": "the platform's GPIO driver call in a C loop, called once from PHP"
+        },
+        "ram.c_internal_8k": {
+            "id": "ram.c_internal_8k",
+            "unit": "MB/s",
+            "write": 945.195,
+            "read": 238.856,
+            "copy": 556.421,
+            "bytes": 8192
+        },
+        "ram.c_internal_64k": {
+            "id": "ram.c_internal_64k",
+            "unit": "MB/s",
+            "write": 946.048,
+            "read": 238.218,
+            "copy": 368.261,
+            "bytes": 65536
+        },
+        "ram.c_external_8k": {
+            "id": "ram.c_external_8k",
+            "unit": "MB/s",
+            "write": 933.831,
+            "read": 238.856,
+            "copy": 556.421,
+            "bytes": 8192
+        },
+        "ram.php_scan_cached": {
+            "id": "ram.php_scan_cached",
+            "unit": "ns/element",
+            "n": 9,
+            "min": 506.088,
+            "median": 506.119,
+            "p90": 506.21,
+            "p99": 506.21,
+            "max": 506.21,
+            "mean": 506.126,
+            "stddev": 0.037,
+            "elements": 512
+        },
+        "ram.php_scan_external": {
+            "id": "ram.php_scan_external",
+            "unit": "ns/element",
+            "n": 9,
+            "min": 615.799,
+            "median": 615.936,
+            "p90": 616.821,
+            "p99": 616.821,
+            "max": 616.821,
+            "mean": 616.018,
+            "stddev": 0.314,
+            "elements": 65536,
+            "slowdown": 1.217
+        },
+        "ram.php_string_256k": {
+            "id": "ram.php_string_256k",
+            "unit": "MB/s",
+            "str_repeat": 89.622,
+            "strrev": 31.606
+        },
+        "handler.imu_sample": {
+            "id": "handler.imu_sample",
+            "unit": "us/call",
+            "n": 15,
+            "min": 67.03,
+            "median": 67.066,
+            "p90": 67.156,
+            "p99": 67.173,
+            "max": 67.173,
+            "mean": 67.083,
+            "stddev": 0.043,
+            "calls": 2000,
+            "note": "unpack + 6 scales + atan2/sqrt + ring of 64 + JSON every 10"
+        },
+        "gc.empty_pass": {
+            "id": "gc.empty_pass",
+            "unit": "us",
+            "n": 50,
+            "min": 14,
+            "median": 14,
+            "p90": 15,
+            "p99": 24,
+            "max": 24,
+            "mean": 14.72,
+            "stddev": 1.762,
+            "threshold": 4001
+        },
+        "gc.pause_0_25mb": {
+            "id": "gc.pause_0_25mb",
+            "unit": "us",
+            "n": 7,
+            "min": 7940,
+            "median": 8400,
+            "p90": 8431,
+            "p99": 8431,
+            "max": 8431,
+            "mean": 8339.286,
+            "stddev": 176.467,
+            "live_bytes": 262368,
+            "nodes": 1489,
+            "roots": 1492,
+            "threshold": 4001,
+            "raised": {
+                "n": 7,
+                "min": 7806,
+                "median": 8385,
+                "p90": 8405,
+                "p99": 8405,
+                "max": 8405,
+                "mean": 8308,
+                "stddev": 221.5806850788218,
+                "roots": 1492
+            },
+            "auto_runs": 15,
+            "auto_collected": 37622,
+            "auto_worst_us": [
+                26917,
+                26807,
+                26774
+            ],
+            "auto_mean_iteration_us": 24.453,
+            "auto_collector_s": 0.382,
+            "auto_threshold": [
+                4001,
+                4001
+            ]
+        },
+        "gc.pause_0_5mb": {
+            "id": "gc.pause_0_5mb",
+            "unit": "us",
+            "n": 7,
+            "min": 20631,
+            "median": 22567,
+            "p90": 22589,
+            "p99": 22589,
+            "max": 22589,
+            "mean": 22295.429,
+            "stddev": 734.021,
+            "live_bytes": 524608,
+            "nodes": 3064,
+            "roots": 3067,
+            "threshold": 4001,
+            "raised": {
+                "n": 7,
+                "min": 20580,
+                "median": 22568,
+                "p90": 22599,
+                "p99": 22599,
+                "max": 22599,
+                "mean": 22288.85714285714,
+                "stddev": 753.726172331267,
+                "roots": 3067
+            },
+            "auto_runs": 20,
+            "auto_collected": 39974,
+            "auto_worst_us": [
+                28892,
+                28860,
+                28799
+            ],
+            "auto_mean_iteration_us": 29.385,
+            "auto_collector_s": 0.56,
+            "auto_threshold": [
+                4001,
+                4001
+            ]
+        },
+        "gc.pause_1mb": {
+            "id": "gc.pause_1mb",
+            "unit": "us",
+            "n": 7,
+            "min": 42183,
+            "median": 43532,
+            "p90": 43667,
+            "p99": 43667,
+            "max": 43667,
+            "mean": 43345.571,
+            "stddev": 517.035,
+            "live_bytes": 1049040,
+            "nodes": 6165,
+            "roots": 4003,
+            "threshold": 4001,
+            "raised": {
+                "n": 7,
+                "min": 42177,
+                "median": 47694,
+                "p90": 48050,
+                "p99": 48050,
+                "max": 48050,
+                "mean": 46967,
+                "stddev": 2116.628923548008,
+                "roots": 6168
+            },
+            "auto_runs": 17,
+            "auto_collected": 39811,
+            "auto_worst_us": [
+                87939,
+                38892,
+                38839
+            ],
+            "auto_mean_iteration_us": 32.781,
+            "auto_collector_s": 0.694,
+            "auto_threshold": [
+                14001,
+                4001
+            ]
+        },
+        "gc.pause_2mb": {
+            "id": "gc.pause_2mb",
+            "unit": "us",
+            "n": 7,
+            "min": 70809,
+            "median": 70853,
+            "p90": 72455,
+            "p99": 72455,
+            "max": 72455,
+            "mean": 71107.143,
+            "stddev": 603.034,
+            "live_bytes": 2097360,
+            "nodes": 10620,
+            "roots": 4003,
+            "threshold": 4001,
+            "raised": {
+                "n": 7,
+                "min": 73018,
+                "median": 83786,
+                "p90": 83900,
+                "p99": 83900,
+                "max": 83900,
+                "mean": 82258.14285714286,
+                "stddev": 4074.8501988241414,
+                "roots": 10623
+            },
+            "auto_runs": 17,
+            "auto_collected": 38977,
+            "auto_worst_us": [
+                98653,
+                53466,
+                53314
+            ],
+            "auto_mean_iteration_us": 38.991,
+            "auto_collector_s": 0.937,
+            "auto_threshold": [
+                14001,
+                4001
+            ]
+        },
+        "gc.pause_4mb": {
+            "id": "gc.pause_4mb",
+            "unit": "us",
+            "n": 7,
+            "min": 150803,
+            "median": 150940,
+            "p90": 156358,
+            "p99": 156358,
+            "max": 156358,
+            "mean": 151706.571,
+            "stddev": 2054.502,
+            "live_bytes": 4194608,
+            "nodes": 23019,
+            "roots": 4003,
+            "threshold": 4001,
+            "raised": {
+                "n": 7,
+                "min": 141578,
+                "median": 169358,
+                "p90": 169698,
+                "p99": 169698,
+                "max": 169698,
+                "mean": 165445.57142857142,
+                "stddev": 10525.508013981127,
+                "roots": 14003
+            },
+            "auto_runs": 12,
+            "auto_collected": 38984,
+            "auto_worst_us": [
+                184671,
+                137854,
+                92787
+            ],
+            "auto_mean_iteration_us": 46.451,
+            "auto_collector_s": 1.24,
+            "auto_threshold": [
+                24001,
+                4001
+            ]
+        },
+        "gc.pause_8mb": {
+            "id": "gc.pause_8mb",
+            "unit": "us",
+            "n": 7,
+            "min": 291266,
+            "median": 307002,
+            "p90": 307523,
+            "p99": 307523,
+            "max": 307523,
+            "mean": 304929.571,
+            "stddev": 6029.418,
+            "live_bytes": 8388912,
+            "nodes": 47815,
+            "roots": 4003,
+            "threshold": 4001,
+            "raised": {
+                "n": 7,
+                "min": 264812,
+                "median": 325860,
+                "p90": 326220,
+                "p99": 326220,
+                "max": 326220,
+                "mean": 317225.4285714286,
+                "stddev": 23112.84840268967,
+                "roots": 14003
+            },
+            "auto_runs": 2,
+            "auto_collected": 38997,
+            "auto_worst_us": [
+                354486,
+                309446,
+                5224
+            ],
+            "auto_mean_iteration_us": 31.982,
+            "auto_collector_s": 0.664,
+            "auto_threshold": [
+                44001,
+                24001
+            ]
+        },
+        "events.latency_idle": {
+            "id": "events.latency_idle",
+            "unit": "us",
+            "n": 400,
+            "min": 28,
+            "median": 30,
+            "p90": 105,
+            "p99": 120,
+            "max": 166,
+            "mean": 48.56,
+            "stddev": 32.268,
+            "period_error_us": {
+                "n": 399,
+                "min": -182,
+                "median": 0,
+                "p90": 86,
+                "p99": 103,
+                "max": 183,
+                "mean": -0.012531328320802004,
+                "stddev": 59.011048649144804
+            },
+            "counters": {
+                "queued": 0,
+                "delivered": 400,
+                "dropped": 0,
+                "coalesced": 0
+            },
+            "note": "latency = listener start - $e->time; period_error = period - 50 ms"
+        },
+        "events.latency_gc": {
+            "id": "events.latency_gc",
+            "unit": "us",
+            "n": 396,
+            "min": 769,
+            "median": 33569,
+            "p90": 88830,
+            "p99": 154170,
+            "max": 181940,
+            "mean": 38543.144,
+            "stddev": 36526.597,
+            "period_error_us": {
+                "n": 395,
+                "min": -49923,
+                "median": -32587,
+                "p90": 81084,
+                "p99": 153254,
+                "max": 181023,
+                "mean": 114.02278481012658,
+                "stddev": 56856.70802976298
+            },
+            "counters": {
+                "queued": 1,
+                "delivered": 396,
+                "dropped": 0,
+                "coalesced": 0
+            },
+            "live_mb": 2,
+            "collect_at_roots": null,
+            "own_collections": 0,
+            "churn_calls": 3030,
+            "churn_worst_us": [
+                203554,
+                133601,
+                101889
+            ],
+            "gc_runs": 153,
+            "gc_collector_s": 13.754,
+            "http_requests": 198,
+            "note": "latency = listener start - $e->time; period_error = period - 50 ms"
+        },
+        "events.throughput": {
+            "id": "events.throughput",
+            "unit": "events/s",
+            "delivered_per_s": 9999.039,
+            "seconds": 20,
+            "counters": {
+                "queued": 1,
+                "delivered": 199981,
+                "dropped": 0,
+                "coalesced": 0
+            },
+            "note": "every(0.1 ms, coalesce: false) with an empty listener"
+        },
+        "events.drops": {
+            "id": "events.drops",
+            "unit": "events",
+            "no_coalesce": {
+                "queued": 0,
+                "delivered": 560,
+                "dropped": 1442,
+                "coalesced": 0
+            },
+            "coalesce": {
+                "queued": 1,
+                "delivered": 434,
+                "dropped": 0,
+                "coalesced": 1564
+            },
+            "pools": {
+                "small": {
+                    "size": 64,
+                    "in_use": 2,
+                    "peak": 64
+                },
+                "medium": {
+                    "size": 16,
+                    "in_use": 0,
+                    "peak": 0
+                },
+                "large": {
+                    "size": 8,
+                    "in_use": 0,
+                    "peak": 0
+                },
+                "isr": {
+                    "size": 8,
+                    "in_use": 0,
+                    "peak": 0,
+                    "dropped": 0
+                },
+                "reserve": {
+                    "size": 4,
+                    "in_use": 0
+                }
+            },
+            "note": "every(5 ms) with a 20 ms listener; half the phase without coalescing, half with"
+        },
+        "events.stats": {
+            "id": "events.stats",
+            "unit": "counters",
+            "pools": {
+                "small": {
+                    "size": 64,
+                    "in_use": 2,
+                    "peak": 64
+                },
+                "medium": {
+                    "size": 16,
+                    "in_use": 0,
+                    "peak": 0
+                },
+                "large": {
+                    "size": 8,
+                    "in_use": 0,
+                    "peak": 0
+                },
+                "isr": {
+                    "size": 8,
+                    "in_use": 0,
+                    "peak": 0,
+                    "dropped": 0
+                },
+                "reserve": {
+                    "size": 4,
+                    "in_use": 0
+                }
+            },
+            "classes": {
+                "Baremetal\\Http\\Request": {
+                    "queued": 0,
+                    "delivered": 354,
+                    "dropped": 0,
+                    "coalesced": 0
+                },
+                "Bench\\Events\\TickIdle": {
+                    "queued": 0,
+                    "delivered": 400,
+                    "dropped": 0,
+                    "coalesced": 0
+                },
+                "Bench\\Events\\TickGc": {
+                    "queued": 0,
+                    "delivered": 397,
+                    "dropped": 0,
+                    "coalesced": 0
+                },
+                "Bench\\Events\\Churn": {
+                    "queued": 0,
+                    "delivered": 3031,
+                    "dropped": 0,
+                    "coalesced": 6917
+                },
+                "Bench\\Events\\Flood": {
+                    "queued": 0,
+                    "delivered": 199982,
+                    "dropped": 0,
+                    "coalesced": 0
+                },
+                "Bench\\Events\\Slow": {
+                    "queued": 0,
+                    "delivered": 560,
+                    "dropped": 1442,
+                    "coalesced": 0
+                },
+                "Bench\\Events\\SlowCoalesced": {
+                    "queued": 1,
+                    "delivered": 434,
+                    "dropped": 0,
+                    "coalesced": 1564
+                }
+            },
+            "cascade": {
+                "dispatch_max_depth": 0,
+                "dispatch_refused": 0,
+                "now_max_depth": 0,
+                "now_refused": 0
+            }
+        },
+        "http.latency_idle": {
+            "id": "http.latency_idle",
+            "unit": "ms",
+            "n": 98,
+            "min": 3.59,
+            "median": 3.88,
+            "p90": 4.2,
+            "p99": 7.59,
+            "max": 7.59
+        },
+        "http.latency_gc": {
+            "id": "http.latency_gc",
+            "unit": "ms",
+            "n": 100,
+            "min": 10.4,
+            "median": 41.64,
+            "p90": 97.36,
+            "p99": 148.96,
+            "max": 176.81
+        },
+        "http.throughput": {
+            "id": "http.throughput",
+            "unit": "ms",
+            "n": 101,
+            "min": 4.46,
+            "median": 4.87,
+            "p90": 5.35,
+            "p99": 9.87,
+            "max": 315.79
+        },
+        "http.drops": {
+            "id": "http.drops",
+            "unit": "ms",
+            "n": 55,
+            "min": 22.08,
+            "median": 34.01,
+            "p90": 1265.14,
+            "p99": 1265.7,
+            "max": 1265.7
+        },
+        "http.done": {
+            "id": "http.done",
+            "unit": "ms",
+            "n": 1,
+            "min": 71.55,
+            "median": 71.55,
+            "p90": 71.55,
+            "p99": 71.55,
+            "max": 71.55
+        }
+    },
+    "skipped": {
+        "ram.c_external_1024k": "cannot allocate 1048576 bytes of external RAM"
+    },
+    "warnings": [
+        "Warning: events: dropped a Bench\\Events\\Slow event (no free small slot); further drops of Bench\\Events\\Slow are counted in Events::stats()"
+    ],
+    "boot": [
+        "phpbm: PSRAM free after start 1393 KB (largest 1376 KB)"
+    ],
+    "complete": true,
+    "begin": {
+        "suite": "1.0.0",
+        "mode": "full"
+    },
+    "label": "esp32p4-eth<br>esp32 · hex 200 MHz · CPU 360 · size"
+}

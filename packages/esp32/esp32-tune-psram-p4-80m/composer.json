@@ -1,0 +1,13 @@
+{
+    "name": "php-baremetal-bench/esp32-tune-psram-p4-80m",
+    "description": "Benchmark variant: ESP32-P4 hex PSRAM at 80 MHz instead of 200 MHz. Only an sdkconfig fragment, applied after the chip's.",
+    "type": "bm-lib",
+    "version": "1.0.0",
+    "license": "MIT",
+    "extra": {
+        "baremetal": {
+            "sources": [],
+            "sdkconfig": "sdkconfig"
+        }
+    }
+}

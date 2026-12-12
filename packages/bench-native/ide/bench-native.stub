@@ -1,0 +1,28 @@
+<?php
+// php-baremetal-bench/bench-native 1.1.0 — IDE helper, not loaded at runtime.
+
+/**
+ * The platform ('esp32', 'stm32', ...), a GPIO the benchmark may toggle when the board names none
+ * (default_gpio, -1 for none), and the platform's facts: cpu_mhz_config, xram_type, xram_mode, xram_mhz,
+ * flash_mode, flash_freq, optimization, cache sizes, tick_hz, php_core, os, os_version, ...
+ */
+function bench_native_info(): array {}
+
+/**
+ * The platform's monotonic clock, in nanoseconds.
+ */
+function bench_native_now(): float {}
+
+/**
+ * Nanoseconds for $writes calls of the platform's GPIO driver in a C loop (high, low, ...); null when the pin
+ * cannot be an output.
+ */
+function bench_native_gpio_toggle(int $pin, int $writes): ?float {}
+
+/**
+ * MB/s (10^6 bytes per second) of memset ('write'), a 32-bit read loop ('read') and memcpy ('copy') on $bytes
+ * of 'internal' or 'external' RAM, each repeated $rounds times; null when it cannot be allocated.
+ *
+ * @return array{write: float, read: float, copy: float}|null
+ */
+function bench_native_mem(string $region, int $bytes, int $rounds): ?array {}

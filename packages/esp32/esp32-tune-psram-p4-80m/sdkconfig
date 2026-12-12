@@ -1,0 +1,5 @@
+# ESP32-P4: hex PSRAM at 80 MHz (the SDK sets 200 MHz). The flash clock does not change.
+CONFIG_SPIRAM_SPEED_80M=y
+# CONFIG_SPIRAM_SPEED_200M is not set
+# CONFIG_SPIRAM_SPEED_250M is not set
+# CONFIG_SPIRAM_SPEED_20M is not set

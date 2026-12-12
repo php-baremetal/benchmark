@@ -1,0 +1,8 @@
+{
+    "sdk": {
+        "name": "esp32",
+        "constraint": "2.0.0",
+        "version": "2.0.0",
+        "sha256": "fba10ea92214c982a58df30115a1738e1b2480157c61fc589fbe27738dda794a"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "name": "php-baremetal-bench/stm32-bench-hal",
+    "description": "STM32 (Zephyr) implementation of the benchmark's platform layer (bench_hal.h).",
+    "type": "bm-hal",
+    "version": "1.0.0",
+    "license": "MIT",
+    "provide": {
+        "php-baremetal-bench/bench-hal": "1.0.0"
+    },
+    "extra": {
+        "baremetal": {
+            "platform": "stm32",
+            "zephyr-kconfig": "zephyr.conf"
+        }
+    }
+}

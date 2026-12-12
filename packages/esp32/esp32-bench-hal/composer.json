@@ -1,0 +1,16 @@
+{
+    "name": "php-baremetal-bench/esp32-bench-hal",
+    "description": "ESP32 (ESP-IDF) implementation of the benchmark's platform layer (bench_hal.h).",
+    "type": "bm-hal",
+    "version": "1.0.0",
+    "license": "MIT",
+    "provide": {
+        "php-baremetal-bench/bench-hal": "1.0.0"
+    },
+    "extra": {
+        "baremetal": {
+            "platform": "esp32",
+            "idf-requires": ["esp_timer", "esp_driver_gpio"]
+        }
+    }
+}

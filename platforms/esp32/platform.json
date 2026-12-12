@@ -1,0 +1,85 @@
+{
+    "description": "ESP32-S3 and ESP32-P4 with the esp32 SDK (ESP-IDF).",
+    "sdk": "esp32@2.0.0",
+    "php": "8.5.13",
+    "board": "generic-esp32s3-octal",
+    "boards": {
+        "generic-esp32s3-octal": "ESP32-S3, octal PSRAM (N16R8, N8R8 modules)",
+        "generic-esp32s3-quad": "ESP32-S3, quad PSRAM (N8R2, N4R2 modules)",
+        "generic-esp32p4": "ESP32-P4, hex PSRAM"
+    },
+    "require": {
+        "php-baremetal/ext-events": "1.2.1",
+        "php-baremetal/ext-gpio": "1.2.0",
+        "php-baremetal/ext-sys": "1.1.1",
+        "php-baremetal-bench/esp32-bench-hal": "1.0.0"
+    },
+    "variants": {
+        "psram-40m": {
+            "what": "PSRAM 80 -> 40 MHz",
+            "require": {
+                "php-baremetal-bench/esp32-tune-psram-40m": "1.0.0"
+            },
+            "boards": [
+                "generic-esp32s3-octal",
+                "generic-esp32s3-quad"
+            ],
+            "group": "psram-clock"
+        },
+        "psram-120m": {
+            "what": "PSRAM and flash 80 -> 120 MHz (experimental in ESP-IDF)",
+            "require": {
+                "php-baremetal-bench/esp32-tune-psram-120m": "1.0.0"
+            },
+            "boards": [
+                "generic-esp32s3-octal",
+                "generic-esp32s3-quad"
+            ],
+            "group": "psram-clock"
+        },
+        "psram-p4-80m": {
+            "what": "PSRAM 200 -> 80 MHz",
+            "require": {
+                "php-baremetal-bench/esp32-tune-psram-p4-80m": "1.0.0"
+            },
+            "boards": [
+                "generic-esp32p4"
+            ],
+            "group": "psram-clock"
+        },
+        "cpu-160m": {
+            "what": "CPU 240 -> 160 MHz",
+            "require": {
+                "php-baremetal-bench/esp32-tune-cpu-160m": "1.0.0"
+            },
+            "boards": [
+                "generic-esp32s3-octal",
+                "generic-esp32s3-quad"
+            ]
+        },
+        "opt-performance": {
+            "what": "the whole firmware at -O2 instead of -Os (SDK option optimization)",
+            "options": {
+                "optimization": "performance"
+            },
+            "boards": [
+                "generic-esp32s3-octal",
+                "generic-esp32s3-quad",
+                "generic-esp32p4"
+            ]
+        },
+        "opcache": {
+            "what": "OPcache without JIT: the optimizer's passes on the suite's code, 1 MB cache taken from memory_limit (boards with 4 MB of PSRAM or more)",
+            "require": {
+                "php-baremetal/php-opcache": "1.0.1"
+            },
+            "options": {
+                "opcache-memory": 1024
+            },
+            "boards": [
+                "generic-esp32s3-octal",
+                "generic-esp32p4"
+            ]
+        }
+    }
+}

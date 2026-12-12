@@ -1,0 +1,132 @@
+I (533) hex_psram: vendor id    : 0x0d (AP)
+I (534) hex_psram: Latency      : 0x01 (Fixed)
+I (534) hex_psram: DriveStr.    : 0x00 (25 Ohm)
+I (534) hex_psram: dev id       : 0x03 (generation 4)
+I (539) hex_psram: density      : 0x07 (256 Mbit)
+I (544) hex_psram: good-die     : 0x06 (Pass)
+I (548) hex_psram: SRF          : 0x02 (Slow Refresh)
+I (552) hex_psram: BurstType    : 0x00 ( Wrap)
+I (557) hex_psram: BurstLen     : 0x03 (2048 Byte)
+I (561) hex_psram: BitMode      : 0x01 (X16 Mode)
+I (566) hex_psram: Readlatency  : 0x04 (14 cycles@Fixed)
+I (571) hex_psram: DriveStrength: 0x00 (1/1)
+I (575) MSPI Timing: Enter psram timing tuning
+I (747) esp_psram: Found 32MB PSRAM device
+I (747) esp_psram: Speed: 200MHz
+I (749) hex_psram: psram CS IO is dedicated
+I (749) cpu_start: Multicore app
+I (761) cpu_start: GPIO 38 and 37 are used as console UART I/O pins
+I (761) cpu_start: Pro cpu start user code
+I (762) cpu_start: cpu freq: 360000000 Hz
+I (763) app_init: Application information:
+I (767) app_init: Project name:     firmware
+I (771) app_init: App version:      0.0.0
+I (775) app_init: Compile time:     Dec 12 2026 17:52:17
+I (780) app_init: ELF file SHA256:  d33a4b081...
+I (784) app_init: ESP-IDF:          v6.1.1
+I (788) efuse_init: Min chip rev:     v1.0
+I (792) efuse_init: Max chip rev:     v1.99 
+I (796) efuse_init: Chip rev:         v1.3
+I (800) heap_init: Initializing. RAM available for dynamic allocation:
+I (806) heap_init: At 4FF2AB30 len 00010490 (65 KiB): RETENT_RAM
+I (812) heap_init: At 4FF3AFC0 len 00004BF0 (18 KiB): RAM
+I (817) heap_init: At 4FF417B0 len 0005E850 (378 KiB): RAM
+I (822) heap_init: At 501080A4 len 00007F5C (31 KiB): RTCRAM
+I (827) heap_init: At 301005B0 len 00001A50 (6 KiB): SPM
+I (833) esp_psram: Adding pool of 32768K of PSRAM memory to heap allocator
+I (840) spi_flash: detected chip: gd
+I (842) spi_flash: flash io: dio
+I (846) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (852) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (859) sleep_clock: System sleep clock ICG setting initialization
+I (865) main_task: Started on CPU0
+I (883) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (883) main_task: Calling app_main()
+phpbm: storage embedded
+suite 0.0.0: PHP 8.5.13 on ESP32-P4 (generic) (esp32p4), ESP-IDF v6.1.1, memory_limit 29696 KB, core 1
+phpbm: PSRAM free after start 1401 KB (largest 1376 KB)
+--- /app/index.php (event-driven) ---
+# starting in 5 s
+# starting in 4 s
+# starting in 3 s
+# starting in 2 s
+# starting in 1 s
+BENCH-BEGIN {"suite":"1.0.0","mode":"full"}
+# group env
+BENCH {"id":"env","unit":"info","label":"esp32p4","mode":"full","suite":"1.0.0","php":"8.5.13","int_size":4,"memory_limit":"30408704","extensions":"Core,pcre,hash,json,random,Reflection,uri,standard,SPL,events,bench_native,gpio,sys,phpbm_board","chip":"ESP32-P4","cpu_mhz":360,"sdk_os":"v6.1.1","xram_size":33554432,"internal_heap_size":545403,"platform":"esp32","default_gpio":2,"os":"ESP-IDF","os_version":"v6.1.1","cpu_mhz_config":360,"xram_type":"psram","xram_mode":"hex","xram_mhz":200,"flash_mode":"dio","flash_freq":"80m","optimization":"size","l2cache_bytes":131072,"tick_hz":1000,"php_core":1,"vm_kind":"call","opcache":"off","resolution_ns":7000,"read_ns":7998.95}
+# esp32p4: esp32, PHP 8.5.13 on ESP32-P4, CPU 360 MHz, external RAM psram hex 200 MHz 32 MB, optimization size, VM call, OPcache off
+# group env took 0.2 s; memory left 28,896.9 KB
+# group memory
+BENCH {"id":"memory.footprint","unit":"bytes","zend_usage":587912,"zend_peak":633912,"zend_reserved":1048576,"xram_size":33554432,"xram_free":1429920,"xram_largest_free":1409024,"internal_free":449387,"internal_size":545403,"xram_used":32124512}
+BENCH {"id":"memory.compile_small","unit":"bytes","lines":20,"source_bytes":436,"kept":2144,"peak":40432,"compile_us":{"n":5,"min":3648,"median":3733,"p90":5204,"p99":5204,"max":5204,"mean":4049.6,"stddev":655.1536461014317},"reps":5}
+BENCH {"id":"memory.compile_medium","unit":"bytes","lines":74,"source_bytes":1781,"kept":9296,"peak":51248,"compile_us":{"n":5,"min":8408,"median":8607,"p90":9284,"p99":9284,"max":9284,"mean":8695.6,"stddev":359.664148894493},"reps":5}
+BENCH {"id":"memory.compile_large","unit":"bytes","lines":172,"source_bytes":4729,"kept":26432,"peak":134192,"compile_us":{"n":5,"min":15010,"median":15385,"p90":17619,"p99":17619,"max":17619,"mean":15732.4,"stddev":1075.4216847358064},"reps":5}
+BENCH {"id":"memory.working_set","unit":"bytes","bytes_per_row":356.528,"probe_rows":1000,"rows_that_fit":74082,"target_rows":5000,"build_ms":54.44,"target_bytes":1815216,"scan_ms":30.662,"note":"rows of 5 fields: id, ts, sensor, value, tags (2 strings)"}
+# working set: 357 B/row, 74082 rows fit in 28,659.5 KB
+# group memory took 0.4 s; memory left 28,659.5 KB
+# group cpu
+BENCH {"id":"cpu.loop_iteration","unit":"ns/op","n":15,"min":212.45,"median":212.5,"p90":212.7,"p99":217.35,"max":217.35,"mean":212.857,"stddev":1.247,"iterations":20000}
+BENCH {"id":"cpu.int_add","unit":"ns/op","n":15,"min":220.2,"median":220.4,"p90":220.45,"p99":220.45,"max":220.45,"mean":220.363,"stddev":0.093,"iterations":20000}
+BENCH {"id":"cpu.float_mul","unit":"ns/op","n":15,"min":466.1,"median":466.35,"p90":466.35,"p99":466.4,"max":466.4,"mean":466.287,"stddev":0.092,"iterations":20000}
+BENCH {"id":"cpu.string_append","unit":"ns/op","n":15,"min":1048.85,"median":1049.2,"p90":1049.4,"p99":1049.5,"max":1049.5,"mean":1049.127,"stddev":0.201,"iterations":20000}
+BENCH {"id":"cpu.array_append","unit":"ns/op","n":15,"min":649.25,"median":649.45,"p90":657.75,"p99":658.05,"max":658.05,"mean":651.297,"stddev":3.461,"iterations":20000}
+BENCH {"id":"cpu.array_read","unit":"ns/op","n":15,"min":373.55,"median":373.75,"p90":373.75,"p99":373.85,"max":373.85,"mean":373.7,"stddev":0.093,"iterations":20000}
+BENCH {"id":"cpu.hash_write","unit":"ns/op","n":15,"min":755.7,"median":772.95,"p90":775.55,"p99":777.9,"max":777.9,"mean":769.963,"stddev":6.125,"iterations":20000}
+BENCH {"id":"cpu.hash_read","unit":"ns/op","n":15,"min":745.7,"median":753.35,"p90":764.3,"p99":765.15,"max":765.15,"mean":755.153,"stddev":5.58,"iterations":20000}
+BENCH {"id":"cpu.function_call","unit":"ns/op","n":15,"min":1444.9,"median":1445.15,"p90":1445.35,"p99":1445.4,"max":1445.4,"mean":1445.15,"stddev":0.159,"iterations":20000}
+BENCH {"id":"cpu.method_call","unit":"ns/op","n":15,"min":1547.3,"median":1547.45,"p90":1547.6,"p99":1547.65,"max":1547.65,"mean":1547.46,"stddev":0.118,"iterations":20000}
+BENCH {"id":"cpu.static_call","unit":"ns/op","n":15,"min":1243.6,"median":1243.7,"p90":1243.95,"p99":1244.45,"max":1244.45,"mean":1243.767,"stddev":0.219,"iterations":20000}
+BENCH {"id":"cpu.closure_call","unit":"ns/op","n":15,"min":1533.1,"median":1542.9,"p90":1544.75,"p99":1544.85,"max":1544.85,"mean":1541.32,"stddev":4.087,"iterations":20000}
+BENCH {"id":"cpu.internal_call","unit":"ns/op","n":15,"min":763.75,"median":767.6,"p90":769.75,"p99":769.8,"max":769.8,"mean":767.303,"stddev":1.897,"iterations":20000}
+BENCH {"id":"cpu.property_write","unit":"ns/op","n":15,"min":337.4,"median":337.5,"p90":337.65,"p99":337.65,"max":337.65,"mean":337.5,"stddev":0.068,"iterations":20000}
+BENCH {"id":"cpu.object_new","unit":"ns/op","n":15,"min":4475.45,"median":4529.8,"p90":4544,"p99":4552.05,"max":4552.05,"mean":4519.233,"stddev":25.27,"iterations":20000}
+BENCH {"id":"cpu.sprintf","unit":"ns/op","n":15,"min":18739.65,"median":18825.85,"p90":18871,"p99":18899.85,"max":18899.85,"mean":18826.923,"stddev":39.611,"iterations":20000}
+BENCH {"id":"cpu.json_encode","unit":"ns/op","n":15,"min":19992.6,"median":20192.35,"p90":20218.3,"p99":20221.8,"max":20221.8,"mean":20166.02,"stddev":59.361,"iterations":20000}
+BENCH {"id":"cpu.preg_match","unit":"ns/op","n":15,"min":15968.25,"median":16025.3,"p90":16072.2,"p99":16088.65,"max":16088.65,"mean":16021.883,"stddev":36.768,"iterations":20000}
+# group cpu took 25.1 s; memory left 28,659.5 KB
+# group gpio
+BENCH {"id":"gpio.php_write","unit":"ns/op","n":15,"min":1506.36,"median":1514.82,"p90":1523.42,"p99":1524.84,"max":1524.84,"mean":1514.993,"stddev":5.412,"pin":2,"writes":50000,"toggle_khz":330.072}
+BENCH {"id":"gpio.c_write","unit":"ns/op","n":15,"min":451.878,"median":455.798,"p90":459.796,"p99":467.688,"max":467.688,"mean":456.129,"stddev":3.991,"writes":500000,"toggle_khz":1096.977,"php_over_c":3.323,"note":"the platform's GPIO driver call in a C loop, called once from PHP"}
+# group gpio took 4.9 s; memory left 28,659.5 KB
+# group ram
+BENCH {"id":"ram.c_internal_8k","unit":"MB/s","write":933.416,"read":238.828,"copy":581.452,"bytes":8192}
+BENCH {"id":"ram.c_internal_64k","unit":"MB/s","write":944.344,"read":238.279,"copy":368.277,"bytes":65536}
+BENCH {"id":"ram.c_external_8k","unit":"MB/s","write":933.416,"read":238.835,"copy":581.492,"bytes":8192}
+BENCH {"id":"ram.c_external_1024k","skipped":"cannot allocate 1048576 bytes of external RAM"}
+BENCH {"id":"ram.php_scan_cached","unit":"ns/element","n":9,"min":506.104,"median":506.165,"p90":506.241,"p99":506.241,"max":506.241,"mean":506.161,"stddev":0.046,"elements":512}
+BENCH {"id":"ram.php_scan_external","unit":"ns/element","n":9,"min":615.814,"median":616.043,"p90":616.974,"p99":616.974,"max":616.974,"mean":616.158,"stddev":0.341,"elements":65536,"slowdown":1.217}
+BENCH {"id":"ram.php_string_256k","unit":"MB/s","str_repeat":88.562,"strrev":31.29}
+# group ram took 2.6 s; memory left 28,659.5 KB
+# group handler
+BENCH {"id":"handler.imu_sample","unit":"us/call","n":15,"min":68.913,"median":68.944,"p90":68.983,"p99":68.994,"max":68.994,"mean":68.947,"stddev":0.024,"calls":2000,"note":"unpack + 6 scales + atan2/sqrt + ring of 64 + JSON every 10"}
+# group handler took 2.2 s; memory left 28,659.5 KB
+# group gc
+BENCH {"id":"gc.empty_pass","unit":"us","n":50,"min":14,"median":15,"p90":15,"p99":22,"max":22,"mean":15.16,"stddev":1.017,"threshold":4001}
+BENCH {"id":"gc.pause_0_25mb","unit":"us","n":7,"min":7950,"median":8333,"p90":8340,"p99":8340,"max":8340,"mean":8277.286,"stddev":144.515,"live_bytes":262368,"nodes":1489,"roots":1492,"threshold":4001,"raised":{"n":7,"min":7808,"median":8327,"p90":8352,"p99":8352,"max":8352,"mean":8257.57142857143,"stddev":198.6796895699685,"roots":1492},"auto_runs":15,"auto_collected":37621,"auto_worst_us":[26886,26829,26828],"auto_mean_iteration_us":24.763,"auto_collector_s":0.382,"auto_threshold":[4001,4001]}
+# GC with 0.25 MB live (1489 nodes): worst pass 8.3 ms at 1492 roots, 8.4 ms at 1492 roots
+BENCH {"id":"gc.pause_0_5mb","unit":"us","n":7,"min":20778,"median":22511,"p90":22522,"p99":22522,"max":22522,"mean":22265.143,"stddev":655.804,"live_bytes":524608,"nodes":3064,"roots":3067,"threshold":4001,"raised":{"n":7,"min":20735,"median":22515,"p90":22756,"p99":22756,"max":22756,"mean":22295.285714285714,"stddev":693.9245190186308,"roots":3067},"auto_runs":20,"auto_collected":39973,"auto_worst_us":[28953,28898,28857],"auto_mean_iteration_us":29.917,"auto_collector_s":0.56,"auto_threshold":[4001,4001]}
+# GC with 0.50 MB live (3064 nodes): worst pass 22.5 ms at 3067 roots, 22.8 ms at 3067 roots
+BENCH {"id":"gc.pause_1mb","unit":"us","n":7,"min":42448,"median":43759,"p90":43777,"p99":43777,"max":43777,"mean":43564.286,"stddev":493.318,"live_bytes":1049040,"nodes":6165,"roots":4003,"threshold":4001,"raised":{"n":7,"min":42396,"median":47936,"p90":47984,"p99":47984,"max":47984,"mean":47152.42857142857,"stddev":2097.4832424553365,"roots":6168},"auto_runs":17,"auto_collected":39810,"auto_worst_us":[87880,38809,38676],"auto_mean_iteration_us":33.189,"auto_collector_s":0.692,"auto_threshold":[14001,4001]}
+# GC with 1.00 MB live (6165 nodes): worst pass 43.8 ms at 4003 roots, 48.0 ms at 6168 roots
+BENCH {"id":"gc.pause_2mb","unit":"us","n":7,"min":70898,"median":70940,"p90":72510,"p99":72510,"max":72510,"mean":71157,"stddev":597.061,"live_bytes":2097360,"nodes":10620,"roots":4003,"threshold":4001,"raised":{"n":7,"min":73170,"median":83890,"p90":84102,"p99":84102,"max":84102,"mean":82386.28571428571,"stddev":4064.8259378184825,"roots":10623},"auto_runs":17,"auto_collected":38977,"auto_worst_us":[98686,53495,53408],"auto_mean_iteration_us":39.372,"auto_collector_s":0.937,"auto_threshold":[14001,4001]}
+# GC with 2.00 MB live (10620 nodes): worst pass 72.5 ms at 4003 roots, 84.1 ms at 10623 roots
+BENCH {"id":"gc.pause_4mb","unit":"us","n":7,"min":150802,"median":150858,"p90":155946,"p99":155946,"max":155946,"mean":151606.857,"stddev":1916.067,"live_bytes":4194608,"nodes":23019,"roots":4003,"threshold":4001,"raised":{"n":7,"min":141180,"median":169255,"p90":169498,"p99":169498,"max":169498,"mean":165286.7142857143,"stddev":10630.441127790913,"roots":14003},"auto_runs":12,"auto_collected":38984,"auto_worst_us":[184784,137868,92823],"auto_mean_iteration_us":46.907,"auto_collector_s":1.24,"auto_threshold":[24001,4001]}
+# GC with 4.00 MB live (23019 nodes): worst pass 155.9 ms at 4003 roots, 169.5 ms at 14003 roots
+BENCH {"id":"gc.pause_8mb","unit":"us","n":7,"min":291763,"median":307176,"p90":307394,"p99":307394,"max":307394,"mean":305035.143,"stddev":5853.333,"live_bytes":8388912,"nodes":47815,"roots":4003,"threshold":4001,"raised":{"n":7,"min":264796,"median":325944,"p90":326174,"p99":326174,"max":326174,"mean":317260.71428571426,"stddev":23134.985928345883,"roots":14003},"auto_runs":2,"auto_collected":38997,"auto_worst_us":[355020,309357,5202],"auto_mean_iteration_us":32.603,"auto_collector_s":0.664,"auto_threshold":[44001,24001]}
+# GC with 8.00 MB live (47815 nodes): worst pass 307.4 ms at 4003 roots, 326.2 ms at 14003 roots
+# group gc took 26.4 s; memory left 28,149.5 KB
+# synchronous groups took 61.9 s
+# events phase: latency_idle
+BENCH {"id":"events.latency_idle","unit":"us","n":400,"min":29,"median":30,"p90":33,"p99":34,"max":55,"mean":30.893,"stddev":2.09,"period_error_us":{"n":399,"min":-24,"median":0,"p90":1,"p99":5,"max":8,"mean":-0.06265664160401002,"stddev":1.8290190027613291},"counters":{"queued":0,"delivered":400,"dropped":0,"coalesced":0},"note":"latency = listener start - $e->time; period_error = period - 50 ms"}
+# events phase: latency_gc
+BENCH {"id":"events.latency_gc","unit":"us","n":395,"min":835,"median":31182,"p90":82289,"p99":131249,"max":202092,"mean":36319.182,"stddev":33659.393,"period_error_us":{"n":394,"min":-49935,"median":-29359,"p90":77501,"p99":86350,"max":201193,"mean":135.2944162436548,"stddev":54477.74046477326},"counters":{"queued":1,"delivered":395,"dropped":0,"coalesced":0},"live_mb":2,"collect_at_roots":null,"own_collections":0,"churn_calls":3136,"churn_worst_us":[200535,144243,98309],"gc_runs":155,"gc_collector_s":13.74,"http_requests":0,"note":"latency = listener start - $e->time; period_error = period - 50 ms"}
+# events phase: throughput
+BENCH {"id":"events.throughput","unit":"events/s","delivered_per_s":9998.918,"seconds":20,"counters":{"queued":0,"delivered":199979,"dropped":0,"coalesced":0},"note":"every(0.1 ms, coalesce: false) with an empty listener"}
+# events phase: drops
+
+Warning: events: dropped a Bench\Events\Slow event (no free small slot); further drops of Bench\Events\Slow are counted in Events::stats()
+BENCH {"id":"events.drops","unit":"events","no_coalesce":{"queued":0,"delivered":562,"dropped":1441,"coalesced":0},"coalesce":{"queued":1,"delivered":435,"dropped":0,"coalesced":1562},"pools":{"small":{"size":64,"in_use":2,"peak":64},"medium":{"size":16,"in_use":0,"peak":0},"large":{"size":8,"in_use":0,"peak":0},"isr":{"size":8,"in_use":0,"peak":0,"dropped":0},"reserve":{"size":4,"in_use":0}},"note":"every(5 ms) with a 20 ms listener; half the phase without coalescing, half with"}
+# events phase: done
+BENCH {"id":"events.stats","unit":"counters","pools":{"small":{"size":64,"in_use":2,"peak":64},"medium":{"size":16,"in_use":0,"peak":0},"large":{"size":8,"in_use":0,"peak":0},"isr":{"size":8,"in_use":0,"peak":0,"dropped":0},"reserve":{"size":4,"in_use":0}},"classes":{"Bench\\Events\\TickIdle":{"queued":0,"delivered":400,"dropped":0,"coalesced":0},"Bench\\Events\\TickGc":{"queued":0,"delivered":396,"dropped":0,"coalesced":0},"Bench\\Events\\Churn":{"queued":0,"delivered":3137,"dropped":0,"coalesced":6765},"Bench\\Events\\Flood":{"queued":0,"delivered":199979,"dropped":0,"coalesced":0},"Bench\\Events\\Slow":{"queued":0,"delivered":562,"dropped":1441,"coalesced":0},"Bench\\Events\\SlowCoalesced":{"queued":1,"delivered":435,"dropped":0,"coalesced":1562}},"cascade":{"dispatch_max_depth":0,"dispatch_refused":0,"now_max_depth":0,"now_refused":0}}
+BENCH-END
+# done: copy the console log and ru

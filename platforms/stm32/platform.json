@@ -1,0 +1,26 @@
+{
+    "description": "STM32 with the stm32 SDK (Zephyr). The SDK is in development (0.x): results are previews until it is released.",
+    "sdk": "stm32@^0.1",
+    "php": "8.4.28",
+    "board": "qemu-mps2-an500",
+    "boards": {
+        "qemu-mps2-an500": "QEMU MPS2 AN500 (emulator: checks that the suite runs, its numbers are not results)"
+    },
+    "require": {
+        "php-baremetal/ext-events": "^1.2",
+        "php-baremetal/ext-gpio": "^1.2",
+        "php-baremetal/ext-sys": "^1.1",
+        "php-baremetal-bench/stm32-bench-hal": "1.0.0"
+    },
+    "variants": {
+        "opt-performance": {
+            "what": "the whole firmware at -O2 (SDK option optimization)",
+            "options": {
+                "optimization": "performance"
+            },
+            "boards": [
+                "qemu-mps2-an500"
+            ]
+        }
+    }
+}

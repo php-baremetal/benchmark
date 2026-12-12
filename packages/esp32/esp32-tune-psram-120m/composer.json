@@ -1,0 +1,13 @@
+{
+    "name": "php-baremetal-bench/esp32-tune-psram-120m",
+    "description": "Benchmark variant: PSRAM and flash at 120 MHz (ESP32-S3; octal PSRAM at 120 MHz is experimental in ESP-IDF). Only an sdkconfig fragment, applied after the chip's.",
+    "type": "bm-lib",
+    "version": "1.0.0",
+    "license": "MIT",
+    "extra": {
+        "baremetal": {
+            "sources": [],
+            "sdkconfig": "sdkconfig"
+        }
+    }
+}

@@ -1,0 +1,20 @@
+# PSRAM clock 120 MHz on the ESP32-S3.
+#
+# The ESP32-S3 runs flash and PSRAM on the same memory controller (MSPI), and ESP-IDF 6.1 has timing tables
+# for 120 MHz PSRAM only with the flash at 120 MHz too: this fragment moves both. Flash at 120 MHz on a quad
+# flash chip needs its High Performance Mode (CONFIG_SPI_FLASH_HPM_ENA), which the chips of Espressif's
+# modules support; the boot log says when a chip does not. Some flash chips also need their dummy cycles
+# changed above 80 MHz: CONFIG_BOOTLOADER_FLASH_DC_AWARE lets the bootloader cope with that (it then loads
+# the app in DOUT mode; phpbm flash writes the bootloader too). Octal PSRAM at 120 MHz is experimental in ESP-IDF
+# (it can fail after a temperature change of about 20 degrees), hence CONFIG_IDF_EXPERIMENTAL_FEATURES.
+#
+# Because the flash clock moves too, a 120 MHz run changes how fast code is fetched as well: compare 40 MHz
+# with 80 MHz to isolate the PSRAM (docs/configurations.md).
+CONFIG_IDF_EXPERIMENTAL_FEATURES=y
+CONFIG_SPIRAM_SPEED_120M=y
+# CONFIG_SPIRAM_SPEED_80M is not set
+# CONFIG_SPIRAM_SPEED_40M is not set
+CONFIG_SPI_FLASH_HPM_ENA=y
+CONFIG_ESPTOOLPY_FLASHFREQ_120M=y
+# CONFIG_ESPTOOLPY_FLASHFREQ_80M is not set
+CONFIG_BOOTLOADER_FLASH_DC_AWARE=y

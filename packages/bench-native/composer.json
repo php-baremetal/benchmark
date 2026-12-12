@@ -1,0 +1,17 @@
+{
+    "name": "php-baremetal-bench/bench-native",
+    "description": "The C side of the php-baremetal benchmark, platform neutral: the reference loops PHP is compared with, and the firmware's description of itself. The platform part is a <platform>-bench-hal package.",
+    "type": "bm-ext",
+    "version": "1.1.0",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.3",
+        "php-baremetal-bench/bench-hal": "^1.0"
+    },
+    "extra": {
+        "baremetal": {
+            "module": "bench_native",
+            "ide-stubs": ["ide/bench-native.stub"]
+        }
+    }
+}

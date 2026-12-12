@@ -1,0 +1,507 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "522af9998ec16fdcaa532a6f80bcdc26",
+    "packages": [
+        {
+            "name": "php-baremetal-bench/bench-native",
+            "version": "1.1.0",
+            "dist": {
+                "type": "path",
+                "url": "../packages/bench-native",
+                "reference": "52ab2350f34c8b14b52dc04d771dfcc1ae2a8b14"
+            },
+            "require": {
+                "php": ">=8.3",
+                "php-baremetal-bench/bench-hal": "^1.0"
+            },
+            "type": "bm-ext",
+            "extra": {
+                "baremetal": {
+                    "module": "bench_native",
+                    "ide-stubs": [
+                        "ide/bench-native.stub"
+                    ]
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "description": "The C side of the php-baremetal benchmark, platform neutral: the reference loops PHP is compared with, and the firmware's description of itself. The platform part is a <platform>-bench-hal package.",
+            "transport-options": {
+                "symlink": false,
+                "relative": true
+            }
+        },
+        {
+            "name": "php-baremetal-bench/esp32-bench-hal",
+            "version": "1.0.0",
+            "dist": {
+                "type": "path",
+                "url": "../packages/esp32/esp32-bench-hal",
+                "reference": "02a526bc8bc114a92e1d3a579a69a28dbe83299c"
+            },
+            "provide": {
+                "php-baremetal-bench/bench-hal": "1.0.0"
+            },
+            "type": "bm-hal",
+            "extra": {
+                "baremetal": {
+                    "platform": "esp32",
+                    "idf-requires": [
+                        "esp_timer",
+                        "esp_driver_gpio"
+                    ]
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "description": "ESP32 (ESP-IDF) implementation of the benchmark's platform layer (bench_hal.h).",
+            "transport-options": {
+                "symlink": false,
+                "relative": true
+            }
+        },
+        {
+            "name": "php-baremetal/bm-common",
+            "version": "1.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php-baremetal/bm-common",
+                "reference": "v1.2.0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://repository.php-baremetal.com/php-baremetal/bm-common/1.2.0",
+                "shasum": "b6b72e4c0565bf23f8acf427915769f537345ed4"
+            },
+            "type": "bm-lib",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gianfrancesco Aurecchia",
+                    "email": "gianfri@php-baremetal.com"
+                }
+            ],
+            "description": "Headers shared by php-baremetal packages: the neutral bm_err_t error codes of the bus extensions and their drivers, bm_board.h, the read API for the board's peripheral blocks, and bm_pin.h, pins named in the board file.",
+            "time": "2026-11-23T10:29:28+00:00"
+        },
+        {
+            "name": "php-baremetal/conductor",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php-baremetal/conductor.git",
+                "reference": "940ca69018c0d143393f8e849b68df18006fd064"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/php-baremetal/conductor/zipball/940ca69018c0d143393f8e849b68df18006fd064",
+                "reference": "940ca69018c0d143393f8e849b68df18006fd064",
+                "shasum": ""
+            },
+            "require": {
+                "composer-plugin-api": "^2.0",
+                "php": ">=8.4",
+                "php-baremetal/spec": "^1.1"
+            },
+            "require-dev": {
+                "composer/composer": "^2.8",
+                "phpunit/phpunit": "^11.0"
+            },
+            "type": "composer-plugin",
+            "extra": {
+                "class": "PhpBaremetal\\Conductor\\Plugin"
+            },
+            "autoload": {
+                "psr-4": {
+                    "PhpBaremetal\\Conductor\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gianfrancesco Aurecchia",
+                    "email": "gianfri@php-baremetal.com"
+                }
+            ],
+            "description": "Composer plugin for php-baremetal: binds platform HALs, installs bm-* packages into .phpbm/packages and writes .phpbm/manifest.json.",
+            "support": {
+                "issues": "https://github.com/php-baremetal/conductor/issues",
+                "source": "https://github.com/php-baremetal/conductor/tree/v1.1.0"
+            },
+            "time": "2026-11-07T03:36:42+00:00"
+        },
+        {
+            "name": "php-baremetal/esp32-events-hal",
+            "version": "1.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php-baremetal/esp32-events-hal",
+                "reference": "v1.2.0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://repository.php-baremetal.com/php-baremetal/esp32-events-hal/1.2.0",
+                "shasum": "88a2323445fc70185b23afe39edc6d8f23b8a6a7"
+            },
+            "provide": {
+                "php-baremetal/events-hal": "1.5.0"
+            },
+            "type": "bm-hal",
+            "extra": {
+                "baremetal": {
+                    "platform": "esp32",
+                    "idf-requires": [
+                        "esp_timer",
+                        "esp_driver_gpio",
+                        "esp_pm",
+                        "phpbm"
+                    ]
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gianfrancesco Aurecchia",
+                    "email": "gianfri@php-baremetal.com"
+                }
+            ],
+            "description": "ESP32 events HAL for ext-events: queue, timers, GPIO interrupts, sleep lock.",
+            "time": "2026-11-10T22:48:17+00:00"
+        },
+        {
+            "name": "php-baremetal/esp32-executor",
+            "version": "1.1.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php-baremetal/esp32-executor",
+                "reference": "v1.1.1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://repository.php-baremetal.com/php-baremetal/esp32-executor/1.1.1",
+                "shasum": "9155ee46893e5297db133df3b5bec1621c394464"
+            },
+            "type": "bm-lib",
+            "extra": {
+                "baremetal": {
+                    "idf-requires": [
+                        "esp_timer"
+                    ]
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gianfrancesco Aurecchia",
+                    "email": "gianfri@php-baremetal.com"
+                }
+            ],
+            "description": "ESP32 executor task: device pollers and work run on a core-0 task with an internal-RAM stack.",
+            "time": "2026-11-07T14:08:46+00:00"
+        },
+        {
+            "name": "php-baremetal/esp32-gpio-hal",
+            "version": "1.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php-baremetal/esp32-gpio-hal",
+                "reference": "v1.0.1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://repository.php-baremetal.com/php-baremetal/esp32-gpio-hal/1.0.1",
+                "shasum": "227e564cc5775159ab68d95c68f2e4a1e7712cf3"
+            },
+            "provide": {
+                "php-baremetal/gpio-hal": "1.0.0"
+            },
+            "type": "bm-hal",
+            "extra": {
+                "baremetal": {
+                    "platform": "esp32",
+                    "idf-requires": [
+                        "esp_driver_gpio"
+                    ]
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gianfrancesco Aurecchia",
+                    "email": "gianfri@php-baremetal.com"
+                }
+            ],
+            "description": "ESP32 implementation of the neutral GPIO HAL (bm_gpio_hal.h) over driver/gpio. Carries the esp_driver_gpio idf-requires so the neutral ext-gpio carries none.",
+            "time": "2026-10-28T09:15:55+00:00"
+        },
+        {
+            "name": "php-baremetal/esp32-sys-hal",
+            "version": "1.0.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php-baremetal/esp32-sys-hal",
+                "reference": "v1.0.3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://repository.php-baremetal.com/php-baremetal/esp32-sys-hal/1.0.3",
+                "shasum": "d09491936a54a8b99ad40b7cfa70ea8047bd10d2"
+            },
+            "require": {
+                "php-baremetal/esp32-executor": "^1.0"
+            },
+            "provide": {
+                "php-baremetal/sys-hal": "1.0.0"
+            },
+            "type": "bm-hal",
+            "extra": {
+                "baremetal": {
+                    "platform": "esp32",
+                    "idf-requires": [
+                        "heap",
+                        "esp_timer",
+                        "esp_system",
+                        "esp_hw_support",
+                        "esp_driver_gpio",
+                        "freertos",
+                        "phpbm"
+                    ]
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gianfrancesco Aurecchia",
+                    "email": "gianfri@php-baremetal.com"
+                }
+            ],
+            "description": "ESP32 sys HAL for ext-sys: timing, restart, light and deep sleep, reset reason, chip info, memory.",
+            "time": "2026-11-24T13:51:08+00:00"
+        },
+        {
+            "name": "php-baremetal/ext-events",
+            "version": "1.2.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php-baremetal/ext-events",
+                "reference": "v1.2.1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://repository.php-baremetal.com/php-baremetal/ext-events/1.2.1",
+                "shasum": "30399e91d93a25bb2ab6b580b8b7aa1fbfc6a9e2"
+            },
+            "require": {
+                "php": ">=8.3",
+                "php-baremetal/events-hal": "^1.5"
+            },
+            "type": "bm-ext",
+            "extra": {
+                "baremetal": {
+                    "module": "events",
+                    "options": {
+                        "events-large": {
+                            "max": 65535,
+                            "min": 0,
+                            "type": "int",
+                            "default": 8,
+                            "description": "Large event slots (2 KB each, allocated at boot), for events with a large payload."
+                        },
+                        "events-small": {
+                            "max": 65535,
+                            "min": 8,
+                            "type": "int",
+                            "default": 64,
+                            "description": "Small event slots (32 bytes each, allocated at boot): every queued event, dispatch() event, HTTP request and WebSocket frame takes one; 4 more are kept for object releases."
+                        },
+                        "events-medium": {
+                            "max": 65535,
+                            "min": 0,
+                            "type": "int",
+                            "default": 16,
+                            "description": "Medium event slots (256 bytes each, allocated at boot), for events with a payload."
+                        }
+                    },
+                    "priority": 10,
+                    "ide-stubs": [
+                        "ide/ext-events.stub"
+                    ],
+                    "idf-requires": [
+                        "phpbm"
+                    ]
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gianfrancesco Aurecchia",
+                    "email": "gianfri@php-baremetal.com"
+                }
+            ],
+            "description": "Event bus: events, listeners, timer, pin and button sources. Core, every firmware requires it.",
+            "time": "2026-12-02T11:53:44+00:00"
+        },
+        {
+            "name": "php-baremetal/ext-gpio",
+            "version": "1.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php-baremetal/ext-gpio",
+                "reference": "v1.2.0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://repository.php-baremetal.com/php-baremetal/ext-gpio/1.2.0",
+                "shasum": "ab995506baf0183494ebe7d9ca60dfdd32a82a89"
+            },
+            "require": {
+                "php": ">=8.3",
+                "php-baremetal/bm-common": "^1.2",
+                "php-baremetal/gpio-hal": "^1.0"
+            },
+            "type": "bm-ext",
+            "extra": {
+                "baremetal": {
+                    "module": "gpio",
+                    "ide-stubs": [
+                        "ide/ext-gpio.stub"
+                    ],
+                    "registries": {
+                        "pin_providers": {
+                            "type": "bm_pin_provider_t",
+                            "header": "pin_provider_desc.h"
+                        }
+                    }
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gianfrancesco Aurecchia",
+                    "email": "gianfri@php-baremetal.com"
+                }
+            ],
+            "description": "gpio_* : digital I/O (Baremetal gpio extension), as a Composer package.",
+            "time": "2026-11-23T10:37:35+00:00"
+        },
+        {
+            "name": "php-baremetal/ext-sys",
+            "version": "1.1.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php-baremetal/ext-sys",
+                "reference": "v1.1.1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://repository.php-baremetal.com/php-baremetal/ext-sys/1.1.1",
+                "shasum": "61f4bc8eb23d9bb8efdd21b65e8f6ce626a20219"
+            },
+            "require": {
+                "php": ">=8.3",
+                "php-baremetal/sys-hal": "^1.0"
+            },
+            "type": "bm-ext",
+            "extra": {
+                "baremetal": {
+                    "module": "sys",
+                    "ide-stubs": [
+                        "ide/ext-sys.stub"
+                    ]
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gianfrancesco Aurecchia",
+                    "email": "gianfri@php-baremetal.com"
+                }
+            ],
+            "description": "System functions: delay, uptime, restart, deep sleep and wake cause, reset reason, chip info, memory.",
+            "time": "2026-11-24T13:52:30+00:00"
+        },
+        {
+            "name": "php-baremetal/spec",
+            "version": "v1.5.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php-baremetal/spec.git",
+                "reference": "de388e959fd23d7a970bcc9ee90b5cc724cfeec5"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/php-baremetal/spec/zipball/de388e959fd23d7a970bcc9ee90b5cc724cfeec5",
+                "reference": "de388e959fd23d7a970bcc9ee90b5cc724cfeec5",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.4"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^11.0"
+            },
+            "suggest": {
+                "phpunit/phpunit": "Required by Testing\\DriverConformanceTestCase"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "PhpBaremetal\\Spec\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gianfrancesco Aurecchia",
+                    "email": "gianfri@php-baremetal.com"
+                }
+            ],
+            "description": "Shared model of the php-baremetal build manifest and the SDK driver contract.",
+            "support": {
+                "issues": "https://github.com/php-baremetal/spec/issues",
+                "source": "https://github.com/php-baremetal/spec/tree/v1.5.0"
+            },
+            "time": "2026-11-27T15:09:13+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "platform-overrides": {
+        "php": "8.5.13"
+    },
+    "plugin-api-version": "2.9.0"
+}

@@ -1,0 +1,13 @@
+{
+    "name": "php-baremetal-bench/esp32-tune-cpu-160m",
+    "description": "Benchmark variant: CPU at 160 MHz (the SDK default is 240 MHz on the ESP32-S3). Only an sdkconfig fragment, applied after the chip's.",
+    "type": "bm-lib",
+    "version": "1.0.0",
+    "license": "MIT",
+    "extra": {
+        "baremetal": {
+            "sources": [],
+            "sdkconfig": "sdkconfig"
+        }
+    }
+}
